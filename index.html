@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publish Your First Website</title>
+<!-- ADDING SCREENSHOTS: make an "images" folder next to this file, then replace a box like
+     <div class="shot">N1: ...</div>   with
+     <div class="shot"><img src="images/n1.png" alt="describe the picture"></div> -->
+<style>
+body{font-family:Verdana,system-ui,sans-serif;line-height:1.65;max-width:46rem;margin:auto;padding:1rem;background:#fffdf7;color:#222}
+h1,h2,h3{line-height:1.3}
+h2{margin-top:3rem;padding:.6rem 1rem;border-radius:.6rem;background:#dff3ff}
+#github{background:#eee5ff}
+a{color:#0756a8}
+.pick{display:flex;gap:1rem;flex-wrap:wrap}
+.pick a{flex:1;min-width:14rem;padding:1rem;border:3px solid currentColor;border-radius:.8rem;font-weight:bold;text-align:center}
+.safe{border:4px solid #d9480f;background:#fff0e6;border-radius:.8rem;padding:0 1.2rem}
+.shot{border:3px dashed #888;background:#f1f1f1;border-radius:.6rem;padding:2.5rem 1rem;text-align:center;color:#444;margin:.8rem 0}
+.shot:has(img){padding:0;border-style:solid}
+img{max-width:100%;display:block;margin:auto}
+details{background:#fff7cc;border-radius:.5rem;padding:.5rem 1rem;margin:.8rem 0}
+summary{cursor:pointer;font-weight:bold}
+pre{background:#1e1e2e;color:#f5f5f5;padding:1rem;border-radius:.5rem;overflow-x:auto}
+code{font-size:.95em}
+</style>
+</head>
+<body>
+
+<h1>🚀 Publish Your First Website</h1>
+<p>A <b>website</b> is made of files. <b>Publishing</b> means putting those files on a computer that is always connected to the internet (called a <b>server</b>), so people can visit them using an address (called a <b>URL</b>).</p>
+
+<div class="safe">
+<h3>🛡️ Stop! Read this before you publish</h3>
+<p><b>Anyone in the world can see your website.</b> Copies can stay around even after you delete it.</p>
+<ul>
+<li>🚫 No photos of people without their permission (for children, ask their parent or carer too).</li>
+<li>🚫 No personal information: full names, addresses, phone numbers, email addresses, dates of birth, school or club location.</li>
+<li>🚫 No photos that show where you are: your house, street, school uniform, car number plates.</li>
+<li>✅ Use a nickname that does not contain your real name or birth year.</li>
+<li>✅ Use your own drawings and pictures, or ones you are allowed to use.</li>
+<li>✅ Keep passwords secret (your trusted grown-up can help store them).</li>
+<li>✅ Ask a grown-up to check your site <b>before</b> you publish. Tell them if anything online worries you.</li>
+</ul>
+<details><summary>Hidden information in photos</summary><p>A photo file can secretly store the <b>place</b> and time it was taken. A grown-up can help you remove this before uploading. Also check backgrounds for signs, letters and reflections.</p></details>
+</div>
+
+<h3>Choose your path</h3>
+<div class="pick">
+<a href="#neocities">🐱 Under 13<br>Neocities</a>
+<a href="#github">🐙 13 and over<br>GitHub Pages</a>
+</div>
+
+<h3>Your first web page</h3>
+<p>Both paths can use this code. <b>HTML</b> is the language that tells the browser what is on a page.</p>
+<pre><code>&lt;!doctype html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;meta charset="utf-8"&gt;
+    &lt;title&gt;My Cool Site&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Hello, world! 👋&lt;/h1&gt;
+    &lt;p&gt;I made this website myself.&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<details><summary>What do the tags mean?</summary><p>Words in angle brackets are <b>tags</b>. Most come in pairs: one opens, and one with <code>/</code> closes. <code>title</code> names the browser tab, <code>h1</code> is a big heading and <code>p</code> is a paragraph.</p></details>
+
+<h2 id="neocities">🐱 Path 1: Neocities (under 13)</h2>
+<p><b>Neocities</b> is a free service where you can write and publish web pages inside your browser (the app you use to visit websites).</p>
+<p><b>👪 You need a grown-up!</b> A parent, carer or club leader (with your parent’s permission) creates and looks after the account, using <b>their</b> email address and phone if asked.</p>
+
+<h3>Step 1: Make the account (with your grown-up)</h3>
+<p>Go to <a href="https://neocities.org">neocities.org</a>. Choose a site name, such as <code>purple-rocket-cat</code>. This becomes your address: <code>purple-rocket-cat.neocities.org</code>. Fill in the form and follow any checks.</p>
+<div class="shot">📷 N1: Neocities home page and sign-up form</div>
+<div class="shot">📷 N2: Choosing the free plan and confirming the account</div>
+
+<h3>Step 2: Open your files</h3>
+<p>Sign in and click <b>Edit Site</b>. You will see your files. <code>index.html</code> is your <b>home page</b>, the first page visitors see.</p>
+<div class="shot">📷 N3: The Edit Site button</div>
+<div class="shot">📷 N4: The file list, with index.html circled</div>
+
+<h3>Step 3: Write your page</h3>
+<p>Open <code>index.html</code> for editing. Delete what is there, then type or paste the code from “Your first web page”. Change the words to make it yours.</p>
+<div class="shot">📷 N5: The Edit button on index.html</div>
+<div class="shot">📷 N6: The code editor with the new code</div>
+
+<h3>Step 4: Check, save, visit 🎉</h3>
+<p>Ask your grown-up to check your words. Then click <b>Save</b>. Saving publishes it straight away! Open your address to see it.</p>
+<div class="shot">📷 N7: The Save button</div>
+<div class="shot">📷 N8: The finished website, with the address circled</div>
+
+<details><summary>Add a picture</summary><p>Draw something. On the file page, upload it (for example <code>drawing.png</code>). Then add this line inside <code>body</code>:</p><pre><code>&lt;img src="drawing.png" alt="My drawing of a robot" width="300"&gt;</code></pre><div class="shot">📷 N9: Uploading a picture</div></details>
+<details><summary>Add some colour</summary><p>Put this line inside <code>head</code>, then save:</p><pre><code>&lt;style&gt; body { background: lightyellow; color: darkblue; } &lt;/style&gt;</code></pre></details>
+<details><summary>For grown-ups</summary><p>Stay with the child while they use Neocities. It has public site browsing and social features, so look through the account settings and check the site and its activity regularly. Read the current <a href="https://neocities.org/terms">terms</a> and <a href="https://neocities.org/privacy">privacy policy</a> first.</p></details>
+
+<h2 id="github">🐙 Path 2: GitHub Pages (13 and over)</h2>
+<p>Ask a parent or carer before making an account. You must be at least 13.</p>
+
+<h3>Git and GitHub in one minute</h3>
+<p><b>Version control</b> is like save points in a video game. <b>Git</b> records versions of your project. <b>GitHub</b> is a website that stores a copy online. <b>GitHub Pages</b> turns those files into a website. <b>GitHub Desktop</b> is an app that lets you use Git by clicking buttons.</p>
+<details><summary>Why is this useful?</summary><ul>
+<li><b>Backup:</b> pushed work survives a broken computer.</li>
+<li><b>History:</b> see what changed, and when.</li>
+<li><b>Safety net and rollback:</b> undo a change that broke things.</li>
+<li><b>Sharing and collaboration:</b> others can see your work, and teams can build it together.</li>
+</ul></details>
+<details><summary>Word list</summary><p><b>Repository (repo):</b> your project folder plus its history. <b>Commit:</b> a save point with a short note. <b>Push:</b> send your commits to GitHub.</p></details>
+<p><b>⚠️ Your repo will be public.</b> People can see old versions too. Deleting something later does not remove it from history, so check <b>before</b> you commit. If something private slips out, tell a grown-up straight away.</p>
+
+<h3>Step 1: Create your account (in the browser)</h3>
+<p>Sign up at <a href="https://github.com">github.com</a> and confirm your email. Pick your username carefully: it will be in your web address.</p>
+<div class="shot">📷 G1: GitHub sign-up page</div>
+<p>Then click your profile picture → <b>Settings</b> → <b>Emails</b> and tick <b>Keep my email addresses private</b>.</p>
+<div class="shot">📷 G2: The email privacy setting</div>
+
+<h3>Step 2: Install GitHub Desktop</h3>
+<p>With permission, download it from <a href="https://desktop.github.com">desktop.github.com</a> (Windows or Mac). Open it and choose <b>Sign in to GitHub.com</b>. Your browser will open so you can approve.</p>
+<div class="shot">📷 G3: Download page</div>
+<div class="shot">📷 G4: Sign-in screen</div>
+<p>When asked to set up Git, use your nickname and the email ending in <code>users.noreply.github.com</code>.</p>
+<div class="shot">📷 G5: Name and private email selected</div>
+
+<h3>Step 3: Make your repository</h3>
+<p>Choose <b>File → New repository</b>. Name it exactly <code>YOUR-USERNAME.github.io</code> (swap in your username). Note where the folder is saved, then click <b>Create repository</b>.</p>
+<div class="shot">📷 G6: New repository window with the name filled in</div>
+
+<h3>Step 4: Create your home page</h3>
+<p>Click <b>Show in Explorer</b> (Windows) or <b>Show in Finder</b> (Mac). In that folder, make a file called <code>index.html</code> containing the code from “Your first web page”.</p>
+<details><summary>Windows: using Notepad</summary><p>Open Notepad, paste the code, choose <b>Save as</b>, pick your repo folder, set “Save as type” to <b>All files</b>, and name it <code>index.html</code>.</p><div class="shot">📷 G7: Notepad Save As window</div></details>
+<details><summary>Mac: using TextEdit</summary><p>Open TextEdit and choose <b>Format → Make Plain Text</b> first. Paste the code and save it as <code>index.html</code> in your repo folder.</p><div class="shot">📷 G8: TextEdit in plain text mode</div></details>
+<p>Double-click the file to preview it in your browser. Only you can see this preview.</p>
+
+<h3>Step 5: Commit</h3>
+<p>Back in GitHub Desktop, check the list of changes. At the bottom left, type a note such as “Add home page” and click <b>Commit</b>.</p>
+<div class="shot">📷 G9: Changes list, note box and Commit button</div>
+
+<h3>Step 6: Publish 🎉</h3>
+<p>Do your safety check. Click <b>Publish repository</b>, <b>untick “Keep this code private”</b>, then confirm. Wait a few minutes and visit <code>https://YOUR-USERNAME.github.io</code></p>
+<div class="shot">📷 G10: Publish window with the private box unticked</div>
+<div class="shot">📷 G11: The finished website</div>
+
+<details><summary>Not working? 🔍</summary><ul>
+<li>Check the repo name matches your username, and the file is called <code>index.html</code> (not <code>index.html.txt</code>).</li>
+<li>On github.com, open your repo → <b>Settings → Pages</b>. If needed, choose <b>Deploy from a branch</b>, then <b>main</b> and <b>/ (root)</b>, and click <b>Save</b>.</li>
+</ul><div class="shot">📷 G12: The Pages settings</div></details>
+
+<h3>Updating your site</h3>
+<p>Edit the file → save → <b>Commit</b> → <b>Push origin</b>. Your site updates after a short wait.</p>
+<div class="shot">📷 G13: The Push origin button</div>
+<details><summary>Oops! Undo a change</summary><p>In GitHub Desktop, open <b>History</b>, right-click the commit that caused the problem, choose <b>Revert changes in commit</b>, then click <b>Push origin</b>. This adds a new save point that undoes the old one. (The old one stays in history.)</p><div class="shot">📷 G14: The Revert option in History</div></details>
+
+<h2>✅ Final checklist</h2>
+<label><input type="checkbox"> No personal information</label><br>
+<label><input type="checkbox"> No photos of people without permission, and nothing showing where I am</label><br>
+<label><input type="checkbox"> A grown-up has checked my site</label><br>
+<label><input type="checkbox"> My site opens at its address</label>
+</body>
+</html>
